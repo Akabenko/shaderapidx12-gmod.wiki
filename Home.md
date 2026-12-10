@@ -75,5 +75,84 @@ local dxlevel = render.GetDXLevel()
 local dx12 = dxlevel >= 120 and dxlevel <= 122
 local my_screenspace_mat = dx12 and Material("pp/ssao_dx12") or Material("pp/ssao_dx9")
 ```
+## Image formats
+| Image format | Value | Description |
+|---|:---:|---|
+| IMAGE_FORMAT_UNKNOWN | -1 | |
+| IMAGE_FORMAT_RGBA8888 | 0 | |
+| IMAGE_FORMAT_ABGR8888 | 1 | |
+| IMAGE_FORMAT_RGB888 | 2 | |
+| IMAGE_FORMAT_BGR888 | 3 | |
+| IMAGE_FORMAT_RGB565 | 4 | |
+| IMAGE_FORMAT_I8 | 5 | Used as `IMAGE_FORMAT_R8`. |
+| IMAGE_FORMAT_IA88 | 6 | Fallback to `IMAGE_FORMAT_RGBA8888`. |
+| IMAGE_FORMAT_P8 | 7 | Invalid. |
+| IMAGE_FORMAT_A8 | 8 | `DXGI_FORMAT_A8_UNORM`. |
+| IMAGE_FORMAT_RGB888_BLUESCREEN | 9 | |
+| IMAGE_FORMAT_BGR888_BLUESCREEN | 10 | |
+| IMAGE_FORMAT_ARGB8888 | 11 | |
+| IMAGE_FORMAT_BGRA8888 | 12 | |
+| IMAGE_FORMAT_BC1 | 13 | Same as `IMAGE_FORMAT_DXT1` on D3D9. |
+| IMAGE_FORMAT_BC2 | 14 | Same as `IMAGE_FORMAT_DXT3` on D3D9. |
+| IMAGE_FORMAT_BC3 | 15 | Same as `IMAGE_FORMAT_DXT5` on D3D9. |
+| IMAGE_FORMAT_BGRX8888 | 16 | |
+| IMAGE_FORMAT_BGR565 | 17 | |
+| IMAGE_FORMAT_BGRX5551 | 18 | |
+| IMAGE_FORMAT_BGRA4444 | 19 | |
+| IMAGE_FORMAT_DXT1_ONEBITALPHA | 20 | |
+| IMAGE_FORMAT_BGRA5551 | 21 | |
+| IMAGE_FORMAT_UV88 | 22 | |
+| IMAGE_FORMAT_UVWQ8888 | 23 | |
+| IMAGE_FORMAT_RGBA16161616F | 24 | |
+| IMAGE_FORMAT_RGBA16161616 | 25 | |
+| IMAGE_FORMAT_UVLX8888 | 26 | |
+| IMAGE_FORMAT_R32F | 27 | |
+| IMAGE_FORMAT_RGB323232F | 28 | `DXGI_FORMAT_R32G32B32_FLOAT` |
+| IMAGE_FORMAT_RGBA32323232F | 29 | |
+| IMAGE_FORMAT_NV_DST16 | 30 | |
+| IMAGE_FORMAT_NV_DST24 | 31 | |
+| IMAGE_FORMAT_NV_INTZ | 32 | |
+| IMAGE_FORMAT_NV_RAWZ | 33 | |
+| IMAGE_FORMAT_ATI_DST16 | 34 | |
+| IMAGE_FORMAT_ATI_DST24 | 35 | |
+| IMAGE_FORMAT_NV_NULL | 36 | Used as `IMAGE_FORMAT_R1`. |
+| IMAGE_FORMAT_ATI2N | 37 | BC5. One-surface ATI2N / DXN format. **.vtf** texture format for bump texture. Third layer should be calculated from `.xy`, but `.z` layer is always white. So you can use it in custom shaders and calculate `.z` manual, using `HLSL`. This format used 3Dc block-based compression technique: [ATI Radeon X800 3Dc™ White Paper](https://web.archive.org/web/20051030091037/http://www.ati.com/products/radeonx800/3DcWhitePaper.pdf). |
+| IMAGE_FORMAT_ATI1N | 38 | BC4. Two-surface ATI1N **.vtf** format. |
+| IMAGE_FORMAT_DXT1_RUNTIME | 39 | Invalid. |
+| IMAGE_FORMAT_DXT5_RUNTIME | 40 | |
+| IMAGE_FORMAT_D32F | 41 | Replaced invalid `IMAGE_FORMAT_D32`. |
+| IMAGE_FORMAT_D24S8 | 42 | Default format for Hardware depth. |
+| IMAGE_FORMAT_R24G8 | 43 | Removed `IMAGE_FORMAT_LINEAR_D24S8`. |
+| IMAGE_FORMAT_D24X8 | 44 | |
+| IMAGE_FORMAT_D32FS8X24 | 45 | Removed `IMAGE_FORMAT_D24X4S4`. |
+| IMAGE_FORMAT_RG1616F | 46 | Useful for vertex textures. Used for Velocity buffer. `IMAGE_FORMAT_RG1616F` and `IMAGE_FORMAT_RG3232F` would be a great format for Variance Shadow Maps (VSM shadow filtering), as well as for Dual paraboloid point lights. Not avable for `POSIX`. <br>VSM layers:<br>`.R` - Depth<br>`.G` - Depth^2 |
+| IMAGE_FORMAT_RG3232F | 47 | |
+| IMAGE_FORMAT_R16F | 48 | |
+| IMAGE_FORMAT_RGB111110F | 49 | HDR 32 bit format. Removed `IMAGE_FORMAT_LINEAR_BGRX888`. |
+| IMAGE_FORMAT_R1 | 50 | With fallback to `IMAGE_FORMAT_R8`. Removed `IMAGE_FORMAT_LINEAR_RGBA8888`. |
+| IMAGE_FORMAT_RG88 | 51 | Removed `IMAGE_FORMAT_LINEAR_ABGR8888`. |
+| IMAGE_FORMAT_R9G9B9E5_SHAREDEXP | 52 | Removed `IMAGE_FORMAT_LINEAR_ARGB8888`. |
+| IMAGE_FORMAT_R16 | 53 | Removed `IMAGE_FORMAT_LINEAR_BGRA8888`. |
+| IMAGE_FORMAT_R32 | 54 | Used for compute shader tonemapping from Titanfall. Removed `IMAGE_FORMAT_LINEAR_RGB888`. |
+| IMAGE_FORMAT_RGBA1010102 | 55 | 10 bit-per component render targets. |
+| IMAGE_FORMAT_BGRA1010102 | 56 | |
+| IMAGE_FORMAT_RGBX8888 | 57 | |
+| IMAGE_FORMAT_RG1616 | 58 | |
+| IMAGE_FORMAT_RG3232_UINT | 59 | |
+| IMAGE_FORMAT_RGBA32323232_UINT | 60 | |
+| IMAGE_FORMAT_UNUSED0 | 61 | |
+| IMAGE_FORMAT_UNUSED1 | 62 | |
+| IMAGE_FORMAT_UNUSED2 | 63 | |
+| IMAGE_FORMAT_UNUSED3 | 64 | |
+| IMAGE_FORMAT_UNUSED4 | 65 | |
+| IMAGE_FORMAT_TITANFALL_BC6H | 66 | 7.5 vtf Titanfall DX11 format. Use [MareTF](https://github.com/craftablescience/MareTF). |
+| IMAGE_FORMAT_TITANFALL_BC7 | 67 | 7.5 vtf Titanfall DX11 format. |
+| IMAGE_FORMAT_INTZ | 68 | Legacy format from D3D9. Non functional on D3D11. |
+| IMAGE_FORMAT_R8 | 69 | 7.6 vtf Strata Source DX11 format. Use [vtfedit++](https://github.com/ficool2/VTFLib/releases). |
+| IMAGE_FORMAT_BC7 | 70 | 7.6 vtf Strata Source DX11 format. |
+| IMAGE_FORMAT_BC6H | 71 | 7.6 vtf Strata Source DX11 format. |
+| IMAGE_FORMAT_BC6H_UNSIGNED | 72 | 7.6 vtfedit++ ficool2 format. |
+| IMAGE_FORMAT_BC5 | 73 | 7.6 vtfedit++ ficool2 format. Same as ATI1N. |
+| IMAGE_FORMAT_BC4 | 74 | 7.6 vtfedit++ ficool2 format. Same as ATI2N. |
 
 
