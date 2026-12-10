@@ -66,3 +66,4 @@ You can mount this games:
 |-----|-----|
 |`-shaderapi`|Allow to load graphical Api.|
 |`-no_texture_stream` |Disable texture streaming.|
+|-rubikon|Allow to use Rubikon physic from TF2. (U can get dll from TF2 bin win64.)|
