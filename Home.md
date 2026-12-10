@@ -31,8 +31,34 @@ VertexLitGeneric
 }
 ```
 ## Shaders
-`shaderapidx12` based on Aource SDK 2013 and [LUX shaders](https://developer.valvesoftware.com/wiki/LUX) and on ported shaders from other games.
+`shaderapidx12` based on Source SDK 2013 and [LUX shaders](https://developer.valvesoftware.com/wiki/LUX) and on ported shaders from other games.
 | Shader | Description |
 |---|---|
 | [PBR (Strata shader)](https://developer.valvesoftware.com/wiki/PBR_(Strata_shader)) | More info on [Strata Source wiki](https://wiki.stratasource.org/material/reference/PBR). |
 |[Lightmapped_4WayBlend](https://developer.valvesoftware.com/wiki/Lightmapped_4WayBlend)|With 4 bumpmap support.|
+
+## CSM
+shaderapidx12 support [Env_cascade_light](https://developer.valvesoftware.com/wiki/Env_cascade_light) as CS:GO/INS2 style `cl_csm_enabled 1`. And require the alpha of lightmaps.
+You can compile the map with alpha of lightmap, using [VRAD++ by ficool2](https://ficool2.github.io/HammerPlusPlus-Website/tools.html), using `-lightmapformat rgbeastyle3 -propalpha`. The final command line for VRAD++:
+```
+-final -both -StaticPropPolys -StaticPropLighting -lightmapformat rgbeastyle3 -propalpha -textureshadows -noskyboxrecurse
+```
+| -lightmapformat | Description |
+|---|---|
+| rgbea | plus alpha |
+| rgbea3 | plus alpha per bump |
+| rgbeastyle3 | plus alpha per bump per style |
+
+[CompilePal](https://github.com/ruarai/CompilePal/releases) might come in handy for convenience.
+
+### List of the games with Alpha lightmap support.
+You can mount this games:
+- [Counter-Strike:Global Offensive](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive)
+- [Insurgency](https://developer.valvesoftware.com/wiki/Insurgency)
+- [Day of Infamy](https://developer.valvesoftware.com/wiki/Day_of_Infamy)
+- [Black Mesa](https://developer.valvesoftware.com/wiki/Black_Mesa_(Source))
+- [Military Conflict: Vietnam](https://developer.valvesoftware.com/wiki/Military_Conflict:_Vietnam)
+- [Blade Symphony](https://store.steampowered.com/app/225600/Blade_Symphony/)
+- [Tactical Intervention](https://developer.valvesoftware.com/wiki/Tactical_Intervention) (Download [Tactical Intervention Revived](https://github.com/vingard/Tactical-Intervention-Revived?tab=readme-ov-file#how-to-install)) **require 22th hex patch**.
+- ~~[Counter-Strike Online 2](https://developer.valvesoftware.com/wiki/Counter-Strike_Online_2)~~ ([Unofficial CSO2](https://github.com/lateleite/cso2-launcher)) - 100 [bsp format](https://developer.valvesoftware.com/wiki/BSP_(Source)) is not supported by Gmod.
+
