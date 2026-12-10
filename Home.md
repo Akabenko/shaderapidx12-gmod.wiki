@@ -1,7 +1,7 @@
 ## VMT Fallback
 You can use [$fallbackmaterial](https://developer.valvesoftware.com/wiki/$fallbackmaterial) to get VertexLitGeneric on DX9 and PBR shader on DX12.
-|---|---|
 |Fallback|Decription|
+|---|---|
 |>=DX120| |
 |==DX120| |
 |>=DX110|Check from prev shaderapidx11, but still supported.|
