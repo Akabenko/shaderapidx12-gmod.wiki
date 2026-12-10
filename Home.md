@@ -67,3 +67,13 @@ You can mount this games:
 |`-shaderapi`|Allow to load graphical Api.|
 |`-no_texture_stream` |Disable texture streaming.|
 |`-rubikon`|Allow to use Rubikon physic from TF2. (U can get dll from TF2 bin win64.)|
+## LUA
+[render.GetDXLevel](https://wiki.facepunch.com/gmod/render.GetDXLevel) allow to get actual DirectX level of the client. shaderapidx12 output level `120`.
+### Example of DirectX level check on CLIENT:
+```lua
+local dxlevel = render.GetDXLevel()
+local dx12 = dxlevel >= 120 and dxlevel <= 122
+local my_screenspace_mat = dx12 and Material("pp/ssao_dx12") or Material("pp/ssao_dx9")
+```
+
+
