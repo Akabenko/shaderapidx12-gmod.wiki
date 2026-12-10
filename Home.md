@@ -5,6 +5,7 @@ You can use [$fallbackmaterial](https://developer.valvesoftware.com/wiki/$fallba
 |>=DX120| |
 |==DX120| |
 |>=DX110|Check from prev shaderapidx11, but still supported.|
+
 <br>First case of usage:
 ```cpp
 VertexLitGeneric
