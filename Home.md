@@ -61,4 +61,8 @@ You can mount this games:
 - [Blade Symphony](https://store.steampowered.com/app/225600/Blade_Symphony/)
 - [Tactical Intervention](https://developer.valvesoftware.com/wiki/Tactical_Intervention) (Download [Tactical Intervention Revived](https://github.com/vingard/Tactical-Intervention-Revived?tab=readme-ov-file#how-to-install)) **require 22th hex patch**.
 - ~~[Counter-Strike Online 2](https://developer.valvesoftware.com/wiki/Counter-Strike_Online_2)~~ ([Unofficial CSO2](https://github.com/lateleite/cso2-launcher)) - 100 [bsp format](https://developer.valvesoftware.com/wiki/BSP_(Source)) is not supported by Gmod.
-
+## Command line options
+|Command|Description|
+|-----|-----|
+|`-shaderapi`|Allow to load graphical Api.|
+|`-no_texture_stream` |Disable texture streaming.|
