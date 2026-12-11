@@ -80,7 +80,7 @@ local my_screenspace_mat = dx12 and Material("pp/ssao_dx12") or Material("pp/ssa
 |:---|:---:|:---|:---:|
 | [_rt_FullFrameFB](https://wiki.facepunch.com/gmod/render.GetScreenEffectTexture) | IMAGE_FORMAT_RGBA8888 | Default Gmod Frame Buffer with unused alpha 192 depth. | no |
 | _rt_Normals | IMAGE_FORMAT_RG88 `mat_gbuffer 1`<br>IMAGE_FORMAT_RGBA8888 `mat_gbuffer 2` | Store encoded WorldNormals as .xy using [Octahedron normal vector encoding](https://knarkowicz.wordpress.com/2014/04/16/octahedron-normal-vector-encoding/) and Encoded Velocity as .zw. Velocity used for Per Object + Camera Motion Blur | yes |
-| [_rt_FullFrameDepth](https://wiki.facepunch.com/gmod/render.GetFullScreenDepthTexture) | IMAGE_FORMAT_D32FS8X24 | Hardware Depth with Reversed-Z of the main scene. | no |
+| [_rt_FullFrameDepth](https://wiki.facepunch.com/gmod/render.GetFullScreenDepthTexture) | IMAGE_FORMAT_D32FS8X24 | Hardware Depth with Reversed-Z of the main scene. With 3D-sky, but without Viewmodel. | no |
 
 ## Image formats
 | Image format | Value | Description |
