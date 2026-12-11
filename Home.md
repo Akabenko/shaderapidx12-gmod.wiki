@@ -127,20 +127,20 @@ local my_screenspace_mat = dx12 and Material("pp/ssao_dx12") or Material("pp/ssa
 | IMAGE_FORMAT_ATI1N | 38 | BC4. Two-surface ATI1N **.vtf** format. |
 | IMAGE_FORMAT_DXT1_RUNTIME | 39 | Invalid. |
 | IMAGE_FORMAT_DXT5_RUNTIME | 40 | |
-| IMAGE_FORMAT_D32F | 41 | Replaced invalid `IMAGE_FORMAT_D32`. |
+| IMAGE_FORMAT_D32F | 41 |  |
 | IMAGE_FORMAT_D24S8 | 42 | Default format for Hardware depth. |
-| IMAGE_FORMAT_R24G8 | 43 | Removed `IMAGE_FORMAT_LINEAR_D24S8`. |
+| IMAGE_FORMAT_R24G8 | 43 |  |
 | IMAGE_FORMAT_D24X8 | 44 | |
 | IMAGE_FORMAT_D32FS8X24 | 45 | Removed `IMAGE_FORMAT_D24X4S4`. |
 | IMAGE_FORMAT_RG1616F | 46 | Useful for vertex textures. Used for Velocity buffer. `IMAGE_FORMAT_RG1616F` and `IMAGE_FORMAT_RG3232F` would be a great format for Variance Shadow Maps (VSM shadow filtering), as well as for Dual paraboloid point lights. Not avable for `POSIX`. <br>VSM layers:<br>`.R` - Depth<br>`.G` - Depth^2 |
 | IMAGE_FORMAT_RG3232F | 47 | |
 | IMAGE_FORMAT_R16F | 48 | |
-| IMAGE_FORMAT_RGB111110F | 49 | HDR 32 bit format. Removed `IMAGE_FORMAT_LINEAR_BGRX888`. |
-| IMAGE_FORMAT_R1 | 50 | With fallback to `IMAGE_FORMAT_R8`. Removed `IMAGE_FORMAT_LINEAR_RGBA8888`. |
-| IMAGE_FORMAT_RG88 | 51 | Removed `IMAGE_FORMAT_LINEAR_ABGR8888`. |
-| IMAGE_FORMAT_R9G9B9E5_SHAREDEXP | 52 | Removed `IMAGE_FORMAT_LINEAR_ARGB8888`. |
-| IMAGE_FORMAT_R16 | 53 | Removed `IMAGE_FORMAT_LINEAR_BGRA8888`. |
-| IMAGE_FORMAT_R32 | 54 | Used for compute shader tonemapping from Titanfall. Removed `IMAGE_FORMAT_LINEAR_RGB888`. |
+| IMAGE_FORMAT_RGB111110F | 49 | HDR 32 bit format. |
+| IMAGE_FORMAT_R1 | 50 | With fallback to `IMAGE_FORMAT_R8`. |
+| IMAGE_FORMAT_RG88 | 51 |  |
+| IMAGE_FORMAT_R9G9B9E5_SHAREDEXP | 52 |  |
+| IMAGE_FORMAT_R16 | 53 |  |
+| IMAGE_FORMAT_R32 | 54 | Used for compute shader tonemapping from Titanfall. |
 | IMAGE_FORMAT_RGBA1010102 | 55 | 10 bit-per component render targets. |
 | IMAGE_FORMAT_BGRA1010102 | 56 | |
 | IMAGE_FORMAT_RGBX8888 | 57 | |
