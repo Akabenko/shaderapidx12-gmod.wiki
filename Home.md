@@ -79,6 +79,7 @@ local dx12 = dxlevel >= 120 and dxlevel <= 122
 local my_screenspace_mat = dx12 and Material("pp/ssao_dx12") or Material("pp/ssao_dx9")
 ```
 - [render.SetRenderTargetEx](https://wiki.facepunch.com/gmod/render.SetRenderTargetEx) supports `rtIndex` in range from `0` to `7`.
+- [render.GetFullScreenDepthTexture](https://wiki.facepunch.com/gmod/render.GetFullScreenDepthTexture) returns the actual `_rt_FullFrameDepth`. Alias to `_rt_PowerOfTwo` was removed.
 ## G-Buffer
 | Name | Format | Description | MSAA support |
 |:---|:---:|:---|:---:|
