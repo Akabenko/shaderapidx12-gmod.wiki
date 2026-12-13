@@ -38,7 +38,7 @@ VertexLitGeneric
 |[Lightmapped_4WayBlend](https://developer.valvesoftware.com/wiki/Lightmapped_4WayBlend)|With 4 bumpmap support.|
 
 ## CSM
-shaderapidx12 support [Env_cascade_light](https://developer.valvesoftware.com/wiki/Env_cascade_light) as CS:GO/INS2 style `cl_csm_enabled 1`. And require the alpha of lightmaps.
+shaderapidx12 support [Env_cascade_light](https://developer.valvesoftware.com/wiki/Env_cascade_light) from [shaderapidx12.fgd](https://github.com/Akabenko/shaderapidx12-gmod/blob/main/bin/win64/shaderapidx12.fgd#L5) as CS:GO/INS2 style `cl_csm_enabled 1`. And require the alpha of lightmaps.
 You can compile the map with alpha of lightmap, using [VRAD++ by ficool2](https://ficool2.github.io/HammerPlusPlus-Website/tools.html), using `-lightmapformat rgbeastyle3 -propalpha`. The final command line for VRAD++:
 ```
 -final -both -StaticPropPolys -StaticPropLighting -lightmapformat rgbeastyle3 -propalpha -textureshadows -noskyboxrecurse
