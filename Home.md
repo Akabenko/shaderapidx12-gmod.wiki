@@ -69,7 +69,7 @@ You can mount this games:
 |-----|-----|
 |`-shaderapi`|Allow to load graphical Api.|
 |`-no_texture_stream` |Disable texture streaming.|
-|`-rubikon`|Allow to use Rubikon physic from TF2. (U can get dll from TF2 bin win64.)|
+|`-rubikon`|Allow to use Rubikon physic from TF2. (U can get dll from TF2 bin win64.) Rubikon can cause the freezes on usage.|
 ## LUA
 [render.GetDXLevel](https://wiki.facepunch.com/gmod/render.GetDXLevel) allow to get actual DirectX level of the client. shaderapidx12 output level `120`.
 ### Example of DirectX level check on CLIENT
