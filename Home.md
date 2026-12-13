@@ -36,7 +36,6 @@ VertexLitGeneric
 |---|---|
 | [PBR (Strata shader)](https://developer.valvesoftware.com/wiki/PBR_(Strata_shader)) | More info on [Strata Source wiki](https://wiki.stratasource.org/material/reference/PBR). |
 |[Lightmapped_4WayBlend](https://developer.valvesoftware.com/wiki/Lightmapped_4WayBlend)|With 4 bumpmap support.|
-
 ## CSM
 shaderapidx12 support [Env_cascade_light](https://developer.valvesoftware.com/wiki/Env_cascade_light) from [shaderapidx12.fgd](https://github.com/Akabenko/shaderapidx12-gmod/blob/main/bin/win64/shaderapidx12.fgd#L5) as CS:GO/INS2 style `cl_csm_enabled 1`. And require the alpha of lightmaps.
 You can compile the map with alpha of lightmap, using [VRAD++ by ficool2](https://ficool2.github.io/HammerPlusPlus-Website/tools.html), using `-lightmapformat rgbeastyle3 -propalpha`. The final command line for VRAD++:
@@ -63,6 +62,8 @@ You can mount this games:
 - [Blade Symphony](https://store.steampowered.com/app/225600/Blade_Symphony/)
 - [Tactical Intervention](https://developer.valvesoftware.com/wiki/Tactical_Intervention) (Download [Tactical Intervention Revived](https://github.com/vingard/Tactical-Intervention-Revived?tab=readme-ov-file#how-to-install)) **require 22th hex patch**.
 - ~~[Counter-Strike Online 2](https://developer.valvesoftware.com/wiki/Counter-Strike_Online_2)~~ ([Unofficial CSO2](https://github.com/lateleite/cso2-launcher)) - 100 [bsp format](https://developer.valvesoftware.com/wiki/BSP_(Source)) is not supported by Gmod.
+## Parallax Corrected Cubemaps
+[VBSP++ by ficool2](https://ficool2.github.io/HammerPlusPlus-Website/tools.html) allow to save as automatic the data of parallax cubemap to `.vtf` of cubemap and to `.vmt` of the brushes. Use the [parallax_obb](https://developer.valvesoftware.com/wiki/Parallax_obb) entity from [shaderapidx12.fgd](https://github.com/Akabenko/shaderapidx12-gmod/blob/main/bin/win64/shaderapidx12.fgd#L44) to add PCC to the map.
 ## Command line options
 |Command|Description|
 |-----|-----|
