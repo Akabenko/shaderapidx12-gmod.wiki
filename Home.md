@@ -51,6 +51,8 @@ You can compile the map with alpha of lightmap, using [VRAD++ by ficool2](https:
 
 [CompilePal](https://github.com/ruarai/CompilePal/releases) or [CompilePal++](https://github.com/riggs9162/CompilePal) might come in handy for convenience.
 
+**Do not give the name for `light_enviroment`. The CSM will stop working.**
+
 ### List of the games with Alpha lightmap support
 You can mount this games:
 - [Counter-Strike:Global Offensive](https://developer.valvesoftware.com/wiki/Counter-Strike:_Global_Offensive)
