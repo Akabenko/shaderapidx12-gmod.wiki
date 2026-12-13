@@ -71,13 +71,14 @@ You can mount this games:
 |`-no_texture_stream` |Disable texture streaming.|
 |`-rubikon`|Allow to use Rubikon physic from TF2. (U can get dll from TF2 bin win64.) Rubikon can cause the freezes on usage.|
 ## LUA
-[render.GetDXLevel](https://wiki.facepunch.com/gmod/render.GetDXLevel) allow to get actual DirectX level of the client. shaderapidx12 output level `120`.
+- [render.GetDXLevel](https://wiki.facepunch.com/gmod/render.GetDXLevel) allow to get actual DirectX level of the client. shaderapidx12 output level `120`.
 ### Example of DirectX level check on CLIENT
 ```lua
 local dxlevel = render.GetDXLevel()
 local dx12 = dxlevel >= 120 and dxlevel <= 122
 local my_screenspace_mat = dx12 and Material("pp/ssao_dx12") or Material("pp/ssao_dx9")
 ```
+- [render.SetRenderTargetEx](https://wiki.facepunch.com/gmod/render.SetRenderTargetEx) supports `rtIndex` in range from `0` to `7`.
 ## G-Buffer
 | Name | Format | Description | MSAA support |
 |:---|:---:|:---|:---:|
