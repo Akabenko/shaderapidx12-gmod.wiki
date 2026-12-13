@@ -45,7 +45,7 @@ You can compile the map with alpha of lightmap, using [VRAD++ by ficool2](https:
 ```
 | -lightmapformat | Description |
 |---|---|
-| rgbea | plus alpha |
+| rgbea | plus alpha (bug: vrad++ broke  with `-lightmapformat rgbea` the dynamic models lighting both on stock Gmod dx9 and dx12) |
 | rgbea3 | plus alpha per bump |
 | rgbeastyle3 | plus alpha per bump per style |
 
