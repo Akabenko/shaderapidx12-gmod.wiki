@@ -95,7 +95,7 @@ local my_screenspace_mat = dx12 and Material("pp/ssao_dx12") or Material("pp/ssa
 | [_rt_FullFrameDepth](https://wiki.facepunch.com/gmod/render.GetFullScreenDepthTexture) | IMAGE_FORMAT_D32FS8X24 | Hardware Depth with Reversed-Z of the main scene. With 3D-sky and viewmodel. | no |
 
 ## Image formats
-Image formats based on [default formats of Source SDK 2013](https://github.com/ValveSoftware/source-sdk-2013/blob/80092f45d567dd680e798f1f9245e719f5fe2155/src/public/bitmap/imageformat.h#L33) with enums from [Strata Source](https://wiki.stratasource.org/modding/formats/vtf-v76), [ficool2's formats](https://github.com/ficool2/VTFLib/blob/eaa9d297a1eaf40d9f96ab59b4f92d42281c1bfc/VTFLib/VTFFormat.h#L123) and [Titanfall formats from MareTF](https://github.com/craftablescience/MareTF/blob/3b12a463137a6d36e76e2132fdbfc60885c9601f/src/common/EnumMappings.cpp#L78). In the middle added formats from CS:GO era, but this enums was shifted.
+Image formats based on [default formats of Source SDK 2013](https://github.com/ValveSoftware/source-sdk-2013/blob/80092f45d567dd680e798f1f9245e719f5fe2155/src/public/bitmap/imageformat.h#L33) with enums from [Strata Source](https://wiki.stratasource.org/modding/formats/vtf-v76), [ficool2's formats](https://github.com/ficool2/VTFLib/blob/eaa9d297a1eaf40d9f96ab59b4f92d42281c1bfc/VTFLib/VTFFormat.h#L123) and [Titanfall formats from MareTF](https://github.com/craftablescience/MareTF/blob/3b12a463137a6d36e76e2132fdbfc60885c9601f/src/common/EnumMappings.cpp#L78). In the middle added formats from CS:GO era & DXGI formats, but this enums was shifted.
 | Image format | Value | Description |
 |---|:---:|---|
 | IMAGE_FORMAT_UNKNOWN | -1 | |
