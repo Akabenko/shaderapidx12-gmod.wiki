@@ -70,7 +70,7 @@ You can mount this games:
 - [Tactical Intervention](https://developer.valvesoftware.com/wiki/Tactical_Intervention) (Download [Tactical Intervention Revived](https://github.com/vingard/Tactical-Intervention-Revived?tab=readme-ov-file#how-to-install)) **require 22th hex patch**.
 - ~~[Counter-Strike Online 2](https://developer.valvesoftware.com/wiki/Counter-Strike_Online_2)~~ ([Unofficial CSO2](https://github.com/lateleite/cso2-launcher)) - 100 [bsp format](https://developer.valvesoftware.com/wiki/BSP_(Source)) is not supported by Gmod.
 ## [Parallax Corrected Cubemaps](https://developer.valvesoftware.com/wiki/Parallax_Corrected_Cubemaps)
-[VBSP++ by ficool2](https://ficool2.github.io/HammerPlusPlus-Website/tools.html) allow to save as automatic the data of parallax cubemap to `.vtf` of cubemap and to `.vmt` of the brushes. Use the [parallax_obb](https://developer.valvesoftware.com/wiki/Parallax_obb) entity from [shaderapidx12.fgd](https://github.com/Akabenko/shaderapidx12-gmod/blob/main/bin/win64/shaderapidx12.fgd#L44) to add PCC to the map. See the Valve Wiki page for the guide of [Parallax Corrected Cubemaps Creation](https://developer.valvesoftware.com/wiki/Parallax_Corrected_Cubemaps/Creation). PCC supported both by Brushes and Models.
+[VBSP++ by ficool2](https://ficool2.github.io/HammerPlusPlus-Website/tools.html) allow to save as automatic the data of parallax cubemap to `.vtf` of cubemap and to `.vmt` of the brushes. Use the [parallax_obb](https://developer.valvesoftware.com/wiki/Parallax_obb) entity from [shaderapidx12.fgd](https://github.com/Akabenko/shaderapidx12-gmod/blob/main/bin/win64/shaderapidx12.fgd#L44) to add PCC to the map. See the Valve Wiki page for the guide of [Parallax Corrected Cubemaps Creation](https://developer.valvesoftware.com/wiki/Parallax_Corrected_Cubemaps/Creation). PCC supported both by Brushes and Models. Also see [Guide of PCC usage from Strata Wiki](https://wiki.stratasource.org/graphics/general/parallax_corrected_cubemaps).
 ## Command line options
 |Command|Description|
 |-----|-----|
@@ -95,6 +95,7 @@ local my_screenspace_mat = dx12 and Material("pp/ssao_dx12") or Material("pp/ssa
 | [_rt_FullFrameDepth](https://wiki.facepunch.com/gmod/render.GetFullScreenDepthTexture) | IMAGE_FORMAT_D32FS8X24 | Hardware Depth with Reversed-Z of the main scene. With 3D-sky and viewmodel. | no |
 
 ## Image formats
+Image formats based on [default formats of Source SDK 2013](https://github.com/ValveSoftware/source-sdk-2013/blob/80092f45d567dd680e798f1f9245e719f5fe2155/src/public/bitmap/imageformat.h#L33) with enums from [Strata Source](https://wiki.stratasource.org/modding/formats/vtf-v76), [ficool2's formats](https://github.com/ficool2/VTFLib/blob/eaa9d297a1eaf40d9f96ab59b4f92d42281c1bfc/VTFLib/VTFFormat.h#L123) and [Titanfall formats from MareTF](https://github.com/craftablescience/MareTF/blob/3b12a463137a6d36e76e2132fdbfc60885c9601f/src/common/EnumMappings.cpp#L78). In the middle added formats from CS:GO era, but this enums was shifted.
 | Image format | Value | Description |
 |---|:---:|---|
 | IMAGE_FORMAT_UNKNOWN | -1 | |
