@@ -94,15 +94,6 @@ Used [PBR_(Strata_shader)](https://developer.valvesoftware.com/wiki/PBR_(Strata_
 | `$parallaxdither` | bool | 0 | Apply dithering to parallax to improve quality. |
 | `$parallaxscale` | float | 1 | Multiplies the number of parallax samples. **Can be expensive.** |
 
-### ORM textures
-
-ORM is the alternative packing to MRAO. If an ORM texture is set, it replaces the MRAO texture of the same layer.
-
-| Parameter | Type | Description |
-|---|---|---|
-| `$ormtexture` | texture | Ambient occlusion in R, roughness in G, metalness in B. |
-| `$ormtexture2` | texture | ORM texture for layer 2. |
-
 ### Cubemap
 
 | Parameter | Type | Default | Description |
